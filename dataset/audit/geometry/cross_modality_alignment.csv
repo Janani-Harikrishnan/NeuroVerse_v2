@@ -1,0 +1,1252 @@
+patient_id,alignment_status,classification_reason,identical_dimensions,identical_axcodes,differing_form_codes,qform_codes_set,sform_codes_set,max_affine_diff,max_spacing_diff,max_origin_diff,max_rotation_shear_diff,max_corner_diff_mm,seg_labels_phase1a,seg_status_phase1a
+BraTS2021_00000,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00002,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00003,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00005,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00006,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00008,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00009,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00011,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00012,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00014,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00016,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00017,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00018,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00019,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00020,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00021,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00022,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00024,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00025,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00026,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00028,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00030,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00031,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00032,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00033,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00035,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00036,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00043,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00044,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00045,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00046,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00048,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00049,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00051,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00052,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00053,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00054,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00056,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00058,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00059,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00060,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00061,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00062,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00063,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00064,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00066,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00068,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00070,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00071,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00072,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00074,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00077,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00078,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00081,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00084,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00085,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00087,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00088,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00089,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00090,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00094,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00095,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00096,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00097,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00098,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00099,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00100,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00101,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00102,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00103,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00104,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00105,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00106,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00107,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00108,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00109,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00110,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00111,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00112,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00113,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00115,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00116,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00117,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00118,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00120,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00121,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00122,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00123,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00124,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00126,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00127,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00128,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00130,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00131,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00132,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00133,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00134,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00136,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00137,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00138,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00139,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00140,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00142,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00143,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00144,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00146,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00147,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00148,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00149,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00150,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00151,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00152,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00154,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00155,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00156,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00157,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00158,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00159,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00160,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00162,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00165,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00166,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00167,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00170,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00171,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00172,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00176,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00177,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00178,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00183,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00184,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00185,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00186,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00187,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00188,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00191,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00192,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00193,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00194,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00195,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00196,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00199,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00201,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00203,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00204,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00206,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00207,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00209,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00210,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00211,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00212,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00214,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00216,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00217,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00218,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00219,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00220,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00221,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00222,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00227,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00228,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00230,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00231,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00233,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00234,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00235,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00236,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00237,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00238,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00239,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00240,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00241,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00242,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00243,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00246,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00247,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00249,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00250,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00251,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00253,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00254,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00258,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00259,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00260,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00261,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00262,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00263,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00266,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00267,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00269,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00270,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00271,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00273,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00274,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00275,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00280,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00281,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00282,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00283,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00284,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00285,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00286,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00288,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00289,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00290,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00291,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00292,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00293,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00294,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00296,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00297,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00298,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00299,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00300,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00301,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00303,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00304,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00305,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00306,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00309,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00310,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00311,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00312,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00313,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00314,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00316,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00317,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00318,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00320,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00321,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00322,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00324,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00325,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00327,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00328,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00329,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00331,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00332,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00334,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00336,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00338,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00339,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00340,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00341,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00343,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00344,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00346,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00347,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00348,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00349,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00350,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00351,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00352,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00353,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00356,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00359,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00360,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00364,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00366,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00367,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00369,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00370,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00371,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00373,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00375,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00376,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00377,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00378,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00379,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00380,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00382,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00383,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00386,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00387,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00388,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00389,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00390,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00391,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00392,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00395,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00397,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00399,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00400,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00401,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00402,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00403,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00404,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00405,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00406,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00407,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00409,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00410,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00412,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00413,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00414,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00416,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00417,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00418,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00419,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00421,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00423,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00425,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00426,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00429,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00430,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00431,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00432,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00433,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00436,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00440,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00441,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00442,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00443,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00444,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00445,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00446,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00448,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00449,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00451,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00452,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00453,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00454,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00455,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00456,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00457,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00459,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00464,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00466,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00468,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00469,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00470,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00472,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00477,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00478,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00479,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00480,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00481,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00483,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00485,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00488,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00491,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00493,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00494,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00495,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00496,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00498,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00499,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00500,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00501,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00502,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00504,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00505,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00506,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00507,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00510,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00511,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00512,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00513,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00514,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00516,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00517,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00518,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00519,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00520,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00523,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00524,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00525,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00526,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00528,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00529,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00530,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00532,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00533,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00537,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00538,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00539,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00540,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00542,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00543,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00544,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00545,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00547,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00548,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00549,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00550,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00551,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00552,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00554,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00555,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00556,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00557,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00558,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00559,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00561,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00563,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00565,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00567,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00568,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00569,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00570,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00571,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00572,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00574,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00575,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00576,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00577,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00578,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00579,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00580,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00581,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00582,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00583,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00584,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00586,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00587,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00588,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00589,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00590,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00591,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00593,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00594,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00596,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00597,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00598,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00599,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00601,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00602,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00604,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00605,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00606,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00607,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00608,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00610,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00611,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00612,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00613,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00615,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00616,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00618,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00619,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00620,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00621,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00622,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00623,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00624,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00625,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00626,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00628,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00630,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00631,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00636,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00638,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00639,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00640,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00641,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00642,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00645,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00646,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00649,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00650,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00651,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00652,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00654,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00655,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00656,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00657,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00658,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00659,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00661,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00663,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00667,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00668,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00674,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00675,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00676,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00677,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00679,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00680,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00682,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00683,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00684,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00685,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00686,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00687,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00688,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00689,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00690,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00691,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00692,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00693,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00694,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00697,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00698,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00703,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00704,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00705,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00706,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00707,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00708,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00709,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00714,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00715,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00716,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00718,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00723,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00724,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00725,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00727,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00728,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00729,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00730,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00731,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00732,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00733,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00734,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00735,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00736,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00737,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00739,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00740,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00742,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00744,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00746,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00747,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00750,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00751,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00753,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_00756,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00757,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00758,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00759,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00760,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00764,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00765,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00767,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00768,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00772,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00773,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00774,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00775,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00777,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00778,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00780,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00781,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00782,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00784,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00787,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00788,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00789,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00791,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00792,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00793,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00795,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00796,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00797,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00799,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00800,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00801,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00802,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00803,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00804,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00805,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00806,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00807,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00808,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00809,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00810,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00811,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00814,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00816,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00818,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00819,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00820,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00823,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00824,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00828,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00830,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00831,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00834,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00836,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00837,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00838,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00839,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00840,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_00999,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01000,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01001,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01002,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01003,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01004,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01005,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01007,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01008,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01009,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01010,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01011,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01012,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01013,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01014,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01015,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01016,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01017,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01018,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01019,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01020,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01021,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01022,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01023,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01024,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01025,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01026,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01027,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01028,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01029,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01030,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01031,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01032,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01033,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01034,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01035,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01036,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01037,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01038,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01039,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01040,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01041,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01042,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01043,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01044,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01045,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01046,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01047,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01048,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01049,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01050,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01051,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01052,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01053,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01054,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01055,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01056,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01057,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01058,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01059,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01060,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01061,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01062,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01063,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01064,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01065,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01066,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01067,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01068,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01069,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01070,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01071,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01072,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01073,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01074,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01075,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01076,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01077,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01078,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01079,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01080,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01081,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01082,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01083,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01084,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01085,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01086,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01087,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01088,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01089,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01090,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01091,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01092,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01093,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01094,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01095,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01096,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01097,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01098,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01099,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01100,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01101,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01102,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01103,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01104,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01105,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01106,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01107,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01108,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01109,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01110,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01111,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01112,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01113,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01114,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01115,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01116,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01117,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01118,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01119,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01120,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01121,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01122,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01123,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01124,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01125,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01126,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01127,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01128,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01129,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01130,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01131,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01132,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01133,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01134,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01135,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01136,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01137,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01138,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01139,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01140,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01141,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01142,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01143,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01144,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01145,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01146,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01147,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01148,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01149,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01150,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01151,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01152,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01153,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01154,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01155,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01156,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01157,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01158,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01159,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01160,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01161,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01162,ALIGNED,exact_match,True,True,True,[1],"[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01163,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01164,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01165,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01166,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01167,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01168,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01169,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01170,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01171,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01172,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01173,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01174,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01175,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01176,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01177,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01178,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01179,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2]",OK
+BraTS2021_01180,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01181,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01182,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01183,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01184,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01185,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01186,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01187,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01188,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01189,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01190,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01191,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01192,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01193,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01194,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01195,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01196,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01197,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01198,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01199,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01200,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01201,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01202,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01203,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01204,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01205,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01206,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01207,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01208,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01209,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01210,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01211,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01212,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01213,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01214,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01215,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01216,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01217,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01218,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01219,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01220,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01221,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01222,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01223,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01224,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01225,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01226,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01227,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01228,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01229,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01230,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01231,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01232,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01233,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01234,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01235,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01236,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01237,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01238,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01239,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01240,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01241,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01242,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01243,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01244,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01245,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01246,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01247,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01248,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01249,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01250,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01251,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01252,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01253,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01254,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01255,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01256,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01257,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01258,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01259,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01260,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01261,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01262,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01263,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01264,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01265,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01266,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01267,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01268,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01269,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01270,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01271,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01272,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01273,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01274,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01275,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01276,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01277,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01278,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01279,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01280,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01281,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01282,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01283,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01284,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01285,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01286,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01287,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01288,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01289,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01290,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01291,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01292,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01293,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01294,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01295,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01296,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01297,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01298,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01299,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01300,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01301,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01302,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01303,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01304,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01305,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01306,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01307,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01308,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01309,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01310,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01311,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01312,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01313,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01314,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01315,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01316,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01317,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01318,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01319,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01320,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01321,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01322,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01323,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01324,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01325,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01326,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01327,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01328,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01329,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01330,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01331,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01332,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01333,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01334,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01335,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01336,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01337,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01338,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01339,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01340,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01341,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01342,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01343,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01344,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01345,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01346,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01347,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01348,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01349,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01350,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2]",OK
+BraTS2021_01351,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01352,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01353,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01354,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01355,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01356,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01357,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01358,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01359,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01360,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01361,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01362,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01363,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01364,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01365,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01366,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01367,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01368,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01369,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01370,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01371,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01372,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01373,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01374,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01375,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01376,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01377,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01378,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01379,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01380,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01381,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01382,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01383,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01384,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01385,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01386,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01387,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01388,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01389,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01390,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01391,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01392,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01393,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01394,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01395,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01396,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01397,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01398,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01399,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01400,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01401,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01402,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01403,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01404,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01405,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01406,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01407,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01408,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01409,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01410,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01411,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01412,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01413,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01414,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01415,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01416,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01417,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01418,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01419,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01420,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01421,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01422,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01423,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01424,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01425,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01426,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01427,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01428,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01429,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01430,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01431,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01432,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01433,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01434,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01435,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01436,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01437,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01438,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01439,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01440,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01441,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01442,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01443,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01444,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01445,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01446,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01447,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01448,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01449,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01450,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01451,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01452,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01453,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01454,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01455,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01456,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01457,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01458,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01459,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01460,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01461,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01462,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01463,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01464,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01465,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01466,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01467,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01468,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01469,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01470,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01471,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01472,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01473,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01474,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01475,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01476,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01477,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01478,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01479,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01480,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01481,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01482,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01483,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01484,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01485,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01486,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01487,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01488,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01489,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01490,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01491,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01492,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01493,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01494,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01495,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01496,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01497,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01498,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01499,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01500,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01501,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01502,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01503,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01504,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01505,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01506,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01507,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01508,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01509,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01510,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01511,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01512,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01513,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01514,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01515,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01516,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01517,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01518,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01519,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01520,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01521,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01522,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01523,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01524,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01525,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01526,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01527,ALIGNED,exact_match,True,True,True,"[1, 2]",[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01528,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01529,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01530,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01531,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 4]",OK
+BraTS2021_01532,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01533,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01534,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01535,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK
+BraTS2021_01536,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01537,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01538,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01539,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01540,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01541,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01542,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01543,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01544,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01545,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01546,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01547,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01548,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01549,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01550,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01551,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2]",OK
+BraTS2021_01552,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01553,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01554,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01555,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01556,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01557,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01558,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2]",OK
+BraTS2021_01559,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01560,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01561,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01562,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01563,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01564,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01565,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01566,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01567,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01568,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01569,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01570,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01571,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01572,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01573,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01574,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01575,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01576,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01577,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01578,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01579,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01580,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01581,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01582,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01583,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01584,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01585,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01586,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01587,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01588,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01589,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01590,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01591,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01592,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01593,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01594,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01595,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01596,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01597,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01598,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01599,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01600,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01601,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01602,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01603,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01604,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01605,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01606,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01607,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01608,ALIGNED,exact_match,True,True,True,"[1, 2]","[0, 1]",0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01609,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01610,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01611,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01612,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01613,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01614,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01615,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01616,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01617,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01618,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01619,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01620,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01621,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01622,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01623,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01624,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2]",OK
+BraTS2021_01625,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01626,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01627,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01628,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01629,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01630,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01631,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01632,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01633,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01634,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01635,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01636,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01637,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2]",OK
+BraTS2021_01638,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01639,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01640,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01641,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01642,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01643,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01644,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01645,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01646,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01647,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01648,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01649,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01650,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01651,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01652,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01653,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01654,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01655,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01656,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 2, 4]",OK
+BraTS2021_01657,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01658,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01659,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01660,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01661,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01662,ALIGNED,exact_match,True,True,False,[1],[0],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01663,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01664,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01665,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2, 4]",OK
+BraTS2021_01666,ALIGNED,exact_match,True,True,False,[1],[1],0.0,0.0,0.0,0.0,0.0,"[0, 1, 2]",OK

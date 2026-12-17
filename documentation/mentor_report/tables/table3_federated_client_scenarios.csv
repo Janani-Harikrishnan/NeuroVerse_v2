@@ -1,0 +1,6 @@
+Scenario,BraTS21_Train_C1_C5_Counts,Africa_C6_Train_Count,C6_Sample_Prior_p6,Heterogeneity_Axis,Client_Matched_Eval_Eligible
+iid,"176, 175, 175, 175, 175 (sum=876)",57,0.0611,"Balanced counts, burden, and region shares",No (Forbidden: indistinguishable IID test slices)
+quantity_skew,"53, 88, 140, 228, 367 (sum=876, ratio 6.92:1)",57,0.0611,6.92x BraTS21 sample size imbalance; p5 = 0.3934,No (Forbidden: global test cohort shared across size splits)
+tumour_burden_skew,"176, 175, 175, 175, 175 (sum=876)",57,0.0611,"Mean tumour burden 0.0030 (C1) to 0.0199 (C5), 6.63x",Yes (BraTS21 Test partitioned by C1..C5 burden quintiles + C6 Africa)
+region_skew,"176, 175, 175, 175, 175 (sum=876)",57,0.0611,"Dominant sub-region shares: Edema C1 (0.864), ET C2 (0.386), NCR C3 (0.271)",Yes (BraTS21 Test partitioned by nearest C1..C5 region centroid + C6)
+combined_non_iid,"60, 100, 150, 230, 336 (sum=876, ratio 5.60:1)",57,0.0611,Joint quantity (5.60x) + burden (0.0058..0.0127) + region skew + C6 1.5T,Yes (Primary benchmark; BraTS21 matched 24/30/31/37/66 + C6 24)

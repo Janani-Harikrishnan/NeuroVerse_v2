@@ -1,0 +1,180 @@
+{
+  "ddpf_lite": {
+    "wall_seconds": 117.08,
+    "round_history": [
+      {
+        "round": 1,
+        "train_seconds": 83.936,
+        "comm_bytes": 618010140,
+        "comm_mib": 589.38,
+        "comm_mb": 618.01,
+        "disk_free_gb": 48.42,
+        "val_brats21_mean_dice": 0.5496,
+        "val_africa_mean_dice": 0.6011,
+        "val_macro_mean_dice": 0.57535
+      }
+    ],
+    "c6_diagnostics": {
+      "round": 1,
+      "mode": "ddpf_lite",
+      "client_id": "C6",
+      "num_examples": 57,
+      "is_valid": true,
+      "aggregation_weight": 0.06141,
+      "sample_prior": 0.061093,
+      "reliability_gate": 0.820484,
+      "reliability_score": 0.865363,
+      "cos_to_median": 0.461452,
+      "norm_l2": 11.001867,
+      "norm_ratio": 0.822345,
+      "temporal_score": 1.0,
+      "difficulty_score": 0.5,
+      "diversity_score": 0.5,
+      "raw_mc_uncertainty": 0.0,
+      "raw_hard_region_complexity": 0.5,
+      "train_task_loss": 2.003681,
+      "mc_seconds": 0.0,
+      "peak_vram_gb": 0.7022
+    },
+    "all_clients_diag": [
+      {
+        "client_id": "C1",
+        "num_examples": 60,
+        "reliability_score": 0.877589,
+        "cos_to_median": 0.510354,
+        "norm_ratio": 0.86115,
+        "aggregation_weight": 0.065927
+      },
+      {
+        "client_id": "C2",
+        "num_examples": 100,
+        "reliability_score": 0.848468,
+        "cos_to_median": 0.393871,
+        "norm_ratio": 0.964635,
+        "aggregation_weight": 0.104779
+      },
+      {
+        "client_id": "C3",
+        "num_examples": 150,
+        "reliability_score": 0.873692,
+        "cos_to_median": 0.494767,
+        "norm_ratio": 1.035365,
+        "aggregation_weight": 0.163793
+      },
+      {
+        "client_id": "C4",
+        "num_examples": 230,
+        "reliability_score": 0.868891,
+        "cos_to_median": 0.475564,
+        "norm_ratio": 1.118766,
+        "aggregation_weight": 0.249217
+      },
+      {
+        "client_id": "C5",
+        "num_examples": 336,
+        "reliability_score": 0.853252,
+        "cos_to_median": 0.413009,
+        "norm_ratio": 1.263779,
+        "aggregation_weight": 0.354873
+      },
+      {
+        "client_id": "C6",
+        "num_examples": 57,
+        "reliability_score": 0.865363,
+        "cos_to_median": 0.461452,
+        "norm_ratio": 0.822345,
+        "aggregation_weight": 0.06141
+      }
+    ],
+    "best_val_macro_dice": 0.57535
+  },
+  "ddpf_v2_r1": {
+    "wall_seconds": 137.44,
+    "round_history": [
+      {
+        "round": 1,
+        "train_seconds": 106.578,
+        "comm_bytes": 618027066,
+        "comm_mib": 589.397,
+        "comm_mb": 618.027,
+        "disk_free_gb": 48.09,
+        "val_brats21_mean_dice": 0.558,
+        "val_africa_mean_dice": 0.6105,
+        "val_macro_mean_dice": 0.58425
+      }
+    ],
+    "c6_diagnostics": {
+      "round": 1,
+      "mode": "ddpf_v2_r1",
+      "client_id": "C6",
+      "num_examples": 57,
+      "is_valid": true,
+      "aggregation_weight": 0.062242,
+      "sample_prior": 0.061093,
+      "reliability_gate": 0.820483,
+      "reliability_score": 0.865362,
+      "cos_to_median": 0.461446,
+      "norm_l2": 11.001867,
+      "norm_ratio": 0.822345,
+      "temporal_score": 1.0,
+      "difficulty_score": 0.444711,
+      "diversity_score": 0.872816,
+      "raw_mc_uncertainty": 0.9035177929699422,
+      "raw_hard_region_complexity": 0.4053126687859027,
+      "train_task_loss": 2.003681,
+      "mc_seconds": 1.9322,
+      "peak_vram_gb": 0.7006
+    },
+    "all_clients_diag": [
+      {
+        "client_id": "C1",
+        "num_examples": 60,
+        "reliability_score": 0.877587,
+        "cos_to_median": 0.510348,
+        "norm_ratio": 0.86115,
+        "aggregation_weight": 0.0613
+      },
+      {
+        "client_id": "C2",
+        "num_examples": 100,
+        "reliability_score": 0.848467,
+        "cos_to_median": 0.393867,
+        "norm_ratio": 0.964635,
+        "aggregation_weight": 0.100748
+      },
+      {
+        "client_id": "C3",
+        "num_examples": 150,
+        "reliability_score": 0.87369,
+        "cos_to_median": 0.494762,
+        "norm_ratio": 1.035365,
+        "aggregation_weight": 0.14068
+      },
+      {
+        "client_id": "C4",
+        "num_examples": 230,
+        "reliability_score": 0.86889,
+        "cos_to_median": 0.475559,
+        "norm_ratio": 1.118766,
+        "aggregation_weight": 0.261173
+      },
+      {
+        "client_id": "C5",
+        "num_examples": 336,
+        "reliability_score": 0.853251,
+        "cos_to_median": 0.413003,
+        "norm_ratio": 1.263779,
+        "aggregation_weight": 0.373857
+      },
+      {
+        "client_id": "C6",
+        "num_examples": 57,
+        "reliability_score": 0.865362,
+        "cos_to_median": 0.461446,
+        "norm_ratio": 0.822345,
+        "aggregation_weight": 0.062242
+      }
+    ],
+    "best_val_macro_dice": 0.58425
+  }
+}

@@ -1,0 +1,54 @@
+# Phase 4 Federated Baseline Configuration (3D U-Net + Flower 1.30.0)
+seed: 42
+
+paths:
+  splits_dir: "/home/janani/Projects/Neuroverse/dataset/splits"
+  preprocessed_dir: "/home/janani/Projects/Neuroverse/dataset/preprocessed"
+  clients_dir: "/home/janani/Projects/Neuroverse/dataset/clients"
+  checkpoint_dir: "/home/janani/Projects/Neuroverse/results/checkpoints/federated"
+  log_dir: "/home/janani/Projects/Neuroverse/results/logs/federated"
+
+model:
+  name: "unet3d"
+  in_channels: 4
+  out_channels: 4
+  channels: [32, 64, 128, 256, 320]
+  strides: [2, 2, 2, 2]
+  num_res_units: 2
+  norm: "INSTANCE"
+  dropout: 0.0
+
+loss:
+  name: "dice_ce"
+  lambda_dice: 1.0
+  lambda_ce: 1.0
+  squared_pred: false
+
+training:
+  local_epochs: 1
+  patch_size: [96, 96, 96]
+  patches_per_load: 2
+  tumor_bias_prob: 0.70
+  batch_size: 1 # 1 patient * 2 patches = 2 patches/step
+  num_workers: 4
+  lr: 0.0005
+  weight_decay: 0.00001
+  use_amp: true
+  grad_clip_norm: 1.0
+  proximal_mu: 0.01
+
+federated:
+  num_clients: 5
+  num_rounds: 10
+  val_interval: 2
+  fraction_train: 1.0
+  ray_client_cpus: 4
+  ray_client_gpus: 1.0 # sequential single-GPU client execution within 7.53 GB VRAM
+
+evaluation:
+  roi_size: [96, 96, 96]
+  sw_batch_size: 4
+  overlap: 0.25
+
+logging:
+  show_client_progress: false # keep outer round tqdm clean; round_history logs every step

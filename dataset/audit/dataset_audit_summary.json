@@ -1,0 +1,239 @@
+{
+  "audit_timestamp_utc": "2026-12-07T18:15:38.314604+00:00",
+  "source_archive": "/home/janani/Neuroverse/BraTS2021_Training_Data.tar",
+  "source_archive_size_bytes": 13396408320,
+  "audit_scope": "full",
+  "sample_limit": null,
+  "elapsed_seconds": 105.7,
+  "disk_free_bytes_after_audit": 5988425728,
+  "total_tar_entries": 7508,
+  "total_unique_patients_in_archive": 1251,
+  "audited_patients": 1251,
+  "total_expected_files_for_audited": 6255,
+  "total_observed_files_for_audited": 6255,
+  "patients_with_missing_modalities": 0,
+  "duplicate_member_names": {},
+  "duplicate_patient_dirs": {},
+  "duplicate_modality_entries": [],
+  "unexpected_archive_entries": [
+    {
+      "name": "./.DS_Store",
+      "type": "file",
+      "size": 6148
+    }
+  ],
+  "non_regular_archive_entries": [],
+  "corrupt_or_unreadable_files_count": 0,
+  "corrupt_or_unreadable_files": [],
+  "nonfinite_intensity_files_count": 0,
+  "nonfinite_intensity_files": [],
+  "shape_inconsistent_patients_count": 0,
+  "shape_inconsistent_patients": [],
+  "dimension_distribution": {
+    "240x240x155": 6255
+  },
+  "voxel_spacing_distribution": {
+    "1.0x1.0x1.0": 6255
+  },
+  "axcodes_distribution": {
+    "LPS": 6255
+  },
+  "dtype_distribution_by_modality": {
+    "flair": {
+      "int16": 1059,
+      "float32": 192
+    },
+    "t1": {
+      "int16": 1060,
+      "float32": 191
+    },
+    "t1ce": {
+      "int16": 1059,
+      "float32": 192
+    },
+    "t2": {
+      "int16": 1062,
+      "float32": 189
+    },
+    "seg": {
+      "uint8": 427,
+      "uint16": 753,
+      "int16": 71
+    }
+  },
+  "segmentation_label_statistics": {
+    "all_observed_unique_labels": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "expected_brats_labels": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "total_voxel_counts_by_label": {
+      "0": 11048872504,
+      "1": 17896396,
+      "2": 75328509,
+      "4": 26830591
+    },
+    "patient_presence_counts_by_label": {
+      "0": 1251,
+      "1": 1208,
+      "2": 1250,
+      "4": 1218
+    },
+    "unexpected_label_patients_count": 0,
+    "unexpected_label_patients": [],
+    "empty_tumor_patients_count": 0,
+    "empty_tumor_patients": []
+  },
+  "additional_single_patient_archives": [
+    {
+      "archive": "/home/janani/Neuroverse/BraTS2021_00495.tar",
+      "exists": true,
+      "archive_size_bytes": 10321920,
+      "patients_found": [
+        "BraTS2021_00495"
+      ],
+      "all_present_in_main": true,
+      "all_byte_identical_to_main": true,
+      "unexpected_entries": [],
+      "file_comparisons": [
+        {
+          "patient_id": "BraTS2021_00495",
+          "modality": "flair",
+          "extra_member": "./BraTS2021_00495_flair.nii.gz",
+          "extra_size": 2503035,
+          "extra_sha256": "c48e10e37713b8bd3ac7d77d4e3466afed17fa1e62697de154f1e0a3e501d175",
+          "present_in_main_archive": true,
+          "main_size": 2503035,
+          "main_sha256": "c48e10e37713b8bd3ac7d77d4e3466afed17fa1e62697de154f1e0a3e501d175",
+          "byte_identical_to_main": true
+        },
+        {
+          "patient_id": "BraTS2021_00495",
+          "modality": "seg",
+          "extra_member": "./BraTS2021_00495_seg.nii.gz",
+          "extra_size": 37663,
+          "extra_sha256": "ab96bbc494711d20c9340671e896fadb415aaeec507de02b4c40bd62143b6bc5",
+          "present_in_main_archive": true,
+          "main_size": 37663,
+          "main_sha256": "ab96bbc494711d20c9340671e896fadb415aaeec507de02b4c40bd62143b6bc5",
+          "byte_identical_to_main": true
+        },
+        {
+          "patient_id": "BraTS2021_00495",
+          "modality": "t1",
+          "extra_member": "./BraTS2021_00495_t1.nii.gz",
+          "extra_size": 2652585,
+          "extra_sha256": "d5f4fbe19a2fd0d61de64e80a7061ad314119182fbb6640b21de2185050de7d1",
+          "present_in_main_archive": true,
+          "main_size": 2652585,
+          "main_sha256": "d5f4fbe19a2fd0d61de64e80a7061ad314119182fbb6640b21de2185050de7d1",
+          "byte_identical_to_main": true
+        },
+        {
+          "patient_id": "BraTS2021_00495",
+          "modality": "t1ce",
+          "extra_member": "./BraTS2021_00495_t1ce.nii.gz",
+          "extra_size": 2689385,
+          "extra_sha256": "5b29c167b03c6d1f00503d911d37470d6cc3365abdbde2663ef0b83fd21e34aa",
+          "present_in_main_archive": true,
+          "main_size": 2689385,
+          "main_sha256": "5b29c167b03c6d1f00503d911d37470d6cc3365abdbde2663ef0b83fd21e34aa",
+          "byte_identical_to_main": true
+        },
+        {
+          "patient_id": "BraTS2021_00495",
+          "modality": "t2",
+          "extra_member": "./BraTS2021_00495_t2.nii.gz",
+          "extra_size": 2428304,
+          "extra_sha256": "8ff602f806a00cfa1799bf39eefdc992b3ebfac407f09ed0b7138d7a4c7194fe",
+          "present_in_main_archive": true,
+          "main_size": 2428304,
+          "main_sha256": "8ff602f806a00cfa1799bf39eefdc992b3ebfac407f09ed0b7138d7a4c7194fe",
+          "byte_identical_to_main": true
+        }
+      ]
+    },
+    {
+      "archive": "/home/janani/Neuroverse/BraTS2021_00621.tar",
+      "exists": true,
+      "archive_size_bytes": 10772480,
+      "patients_found": [
+        "BraTS2021_00621"
+      ],
+      "all_present_in_main": true,
+      "all_byte_identical_to_main": true,
+      "unexpected_entries": [],
+      "file_comparisons": [
+        {
+          "patient_id": "BraTS2021_00621",
+          "modality": "flair",
+          "extra_member": "./BraTS2021_00621_flair.nii.gz",
+          "extra_size": 2631287,
+          "extra_sha256": "0bde2d4e7e99a87fac0fc3b69661e01fa258ff2708ced75ea8be0871e5333584",
+          "present_in_main_archive": true,
+          "main_size": 2631287,
+          "main_sha256": "0bde2d4e7e99a87fac0fc3b69661e01fa258ff2708ced75ea8be0871e5333584",
+          "byte_identical_to_main": true
+        },
+        {
+          "patient_id": "BraTS2021_00621",
+          "modality": "seg",
+          "extra_member": "./BraTS2021_00621_seg.nii.gz",
+          "extra_size": 26095,
+          "extra_sha256": "d444fdd972c498d74e26f21c970af94db83b225d5c496790dd07f6732f9f493e",
+          "present_in_main_archive": true,
+          "main_size": 26095,
+          "main_sha256": "d444fdd972c498d74e26f21c970af94db83b225d5c496790dd07f6732f9f493e",
+          "byte_identical_to_main": true
+        },
+        {
+          "patient_id": "BraTS2021_00621",
+          "modality": "t1",
+          "extra_member": "./BraTS2021_00621_t1.nii.gz",
+          "extra_size": 2754874,
+          "extra_sha256": "d36c8087f50d26de188c4780dc1376ac5c3915e127b3048a22f6afb2acacef4e",
+          "present_in_main_archive": true,
+          "main_size": 2754874,
+          "main_sha256": "d36c8087f50d26de188c4780dc1376ac5c3915e127b3048a22f6afb2acacef4e",
+          "byte_identical_to_main": true
+        },
+        {
+          "patient_id": "BraTS2021_00621",
+          "modality": "t1ce",
+          "extra_member": "./BraTS2021_00621_t1ce.nii.gz",
+          "extra_size": 2821612,
+          "extra_sha256": "6868ed12c7b0d4408069c201cd3754df9597f61e09da92b98b73013e9907de16",
+          "present_in_main_archive": true,
+          "main_size": 2821612,
+          "main_sha256": "6868ed12c7b0d4408069c201cd3754df9597f61e09da92b98b73013e9907de16",
+          "byte_identical_to_main": true
+        },
+        {
+          "patient_id": "BraTS2021_00621",
+          "modality": "t2",
+          "extra_member": "./BraTS2021_00621_t2.nii.gz",
+          "extra_size": 2518267,
+          "extra_sha256": "6d038a25334428f9388c0d68e27f01c4dbf2b241c4e2f942c34b5f2d4f06dec3",
+          "present_in_main_archive": true,
+          "main_size": 2518267,
+          "main_sha256": "6d038a25334428f9388c0d68e27f01c4dbf2b241c4e2f942c34b5f2d4f06dec3",
+          "byte_identical_to_main": true
+        }
+      ]
+    }
+  ],
+  "reference_patient_verification": {
+    "reference_dir": "/home/janani/Neuroverse/BraTS2021_00000",
+    "patient_id": "BraTS2021_00000",
+    "verified": true,
+    "mismatches": []
+  },
+  "overall_audit_status": "PASS"
+}

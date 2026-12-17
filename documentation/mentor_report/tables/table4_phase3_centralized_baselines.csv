@@ -1,0 +1,3 @@
+Model,Parameters,Train_Epochs,Patch_Size,Train_Time_s,Peak_VRAM_GB,BraTS21_Val_Mean_Dice,BraTS21_Test_Mean_Dice,BraTS21_Test_WT_Dice,BraTS21_Test_TC_Dice,BraTS21_Test_ET_Dice,BraTS21_Test_HD95,Africa_ZeroShot_Glioma_Dice,Africa_ZeroShot_AllCNS_Dice,Africa_ZeroShot_OtherNeoplasms_Dice
+"3D U-Net (InstanceNorm3d, Seed 42)",12872425,15,96x96x96,864.49,0.929,0.8588,0.866,0.9062,0.8755,0.8163,11.6359,0.861,0.8231,0.7531
+SegResNet (Seed 42),18791940,15,96x96x96,4549.45,2.918,0.8777,0.8831,0.9208,0.8902,0.8383,8.6973,0.8662,0.8443,0.804

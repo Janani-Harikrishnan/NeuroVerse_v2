@@ -1,0 +1,31 @@
+# Independent Phase 8 Algorithm Config: DDPF-Lite (FedAvg x Reliability Gate + Optional Ditto)
+algorithm: "ddpf_lite"
+base_config: "/home/janani/Projects/Neuroverse/configs/phase8/phase8_base.yaml"
+ddpf:
+  uncertainty:
+    enabled: false
+  difficulty:
+    enabled: false
+  diversity:
+    enabled: false
+  reliability:
+    enabled: true
+    weight_align: 0.50
+    weight_norm: 0.30
+    weight_temporal: 0.20
+    norm_ratio_tolerance: 1.8
+    norm_ratio_sigma: 1.2
+    min_cosine_threshold: -0.15
+  aggregation:
+    mode: "ddpf_lite"
+    use_reliability: true
+    reliability_threshold: 0.25
+    apply_bounded_simplex: false # Explicitly preserves p_k * g(R_k^t) without [0.08, 0.40] clamping
+    server_lr: 1.0
+  personalization:
+    enabled: true
+    local_steps: 15
+    lr: 0.00025
+    proximal_mu: 0.05
+    blend_gamma: 1.0
+description: "DDPF-Lite: exact FedAvg * Reliability Gate (zero MC/diversity bottleneck passes) + Ditto personalization."

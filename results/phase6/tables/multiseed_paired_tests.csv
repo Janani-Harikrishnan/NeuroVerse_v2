@@ -1,0 +1,25 @@
+scenario,comparison,metric,n_seeds,ddpf_mean,baseline_mean,mean_diff,diff_std,paired_t_p,cohens_d_z,paired_t_p_holm,significant_holm_0_05
+tumour_burden_skew,DDPF-Neuro vs FedAvg,Global Mean Dice,3,0.781,0.7798,0.0012,0.0025,0.488913,0.4855,1.0,False
+tumour_burden_skew,DDPF-Neuro vs FedAvg,Client/Pers Mean Dice,3,0.755,0.7296,0.0254,0.017,0.122187,1.4963,1.0,False
+tumour_burden_skew,DDPF-Neuro vs FedAvg,Worst-Client Dice,3,0.7134,0.6858,0.0276,0.0558,0.482123,0.4943,1.0,False
+tumour_burden_skew,DDPF-Neuro vs FedAvg,Global Mean HD95,3,32.9108,33.2206,-0.3098,0.8792,0.603714,-0.3524,1.0,False
+tumour_burden_skew,DDPF-Neuro vs FedProx,Global Mean Dice,3,0.781,0.7748,0.0062,0.0038,0.104915,1.639,1.0,False
+tumour_burden_skew,DDPF-Neuro vs FedProx,Client/Pers Mean Dice,3,0.755,0.722,0.033,0.0081,0.019298,4.0957,0.44385399999999997,False
+tumour_burden_skew,DDPF-Neuro vs FedProx,Worst-Client Dice,3,0.7134,0.67,0.0434,0.0455,0.24088,0.9522,1.0,False
+tumour_burden_skew,DDPF-Neuro vs FedProx,Global Mean HD95,3,32.9108,34.3777,-1.4669,1.9315,0.318919,-0.7595,1.0,False
+tumour_burden_skew,DDPF-Neuro vs Corrected SCAFFOLD,Global Mean Dice,3,0.781,0.7741,0.0069,0.0103,0.36814,0.6656,1.0,False
+tumour_burden_skew,DDPF-Neuro vs Corrected SCAFFOLD,Client/Pers Mean Dice,3,0.755,0.7281,0.0269,0.0053,0.012457,5.1245,0.298968,False
+tumour_burden_skew,DDPF-Neuro vs Corrected SCAFFOLD,Worst-Client Dice,3,0.7134,0.6755,0.0379,0.0402,0.244182,0.9425,1.0,False
+tumour_burden_skew,DDPF-Neuro vs Corrected SCAFFOLD,Global Mean HD95,3,32.9108,35.6895,-2.7787,3.6297,0.316023,-0.7655,1.0,False
+combined_non_iid,DDPF-Neuro vs FedAvg,Global Mean Dice,3,0.8161,0.8199,-0.0039,0.0058,0.370364,-0.6617,1.0,False
+combined_non_iid,DDPF-Neuro vs FedAvg,Client/Pers Mean Dice,3,0.7949,0.7819,0.013,0.0112,0.182543,1.1588,1.0,False
+combined_non_iid,DDPF-Neuro vs FedAvg,Worst-Client Dice,3,0.7628,0.7504,0.0124,0.0246,0.474069,0.5049,1.0,False
+combined_non_iid,DDPF-Neuro vs FedAvg,Global Mean HD95,3,21.8673,21.121,0.7464,2.2213,0.619439,0.336,1.0,False
+combined_non_iid,DDPF-Neuro vs FedProx,Global Mean Dice,3,0.8161,0.8081,0.008,0.0097,0.287755,0.8285,1.0,False
+combined_non_iid,DDPF-Neuro vs FedProx,Client/Pers Mean Dice,3,0.7949,0.762,0.0329,0.0093,0.025616,3.5376,0.563552,False
+combined_non_iid,DDPF-Neuro vs FedProx,Worst-Client Dice,3,0.7628,0.7278,0.035,0.0194,0.088865,1.8052,1.0,False
+combined_non_iid,DDPF-Neuro vs FedProx,Global Mean HD95,3,21.8673,22.4722,-0.6048,4.2303,0.827515,-0.143,1.0,False
+combined_non_iid,DDPF-Neuro vs Corrected SCAFFOLD,Global Mean Dice,3,0.8161,0.8069,0.0092,0.0048,0.080215,1.9138,1.0,False
+combined_non_iid,DDPF-Neuro vs Corrected SCAFFOLD,Client/Pers Mean Dice,3,0.7949,0.7724,0.0225,0.0134,0.100665,1.6793,1.0,False
+combined_non_iid,DDPF-Neuro vs Corrected SCAFFOLD,Worst-Client Dice,3,0.7628,0.7198,0.043,0.051,0.28191,0.8425,1.0,False
+combined_non_iid,DDPF-Neuro vs Corrected SCAFFOLD,Global Mean HD95,3,21.8673,24.8983,-3.031,1.768,0.097167,-1.7144,1.0,False

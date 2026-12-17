@@ -1,0 +1,13 @@
+method,cohort,n_patients,ece_mean,ece_std,brier_mean,brier_std
+"FedAvg (6C, s42)",Glioma_only,24,0.2006,0.1461,0.4708,0.278
+"FedAvg (6C, s42)",All_CNS,37,0.2258,0.171,0.5116,0.3195
+"FedProx (6C, s42)",Glioma_only,24,0.2033,0.1413,0.4897,0.2741
+"FedProx (6C, s42)",All_CNS,37,0.2325,0.164,0.5332,0.3007
+"SCAFFOLD (6C, s42)",Glioma_only,24,0.2086,0.154,0.4934,0.2942
+"SCAFFOLD (6C, s42)",All_CNS,37,0.234,0.1807,0.5324,0.3385
+"DDPF-Lite (6C, s42)",Glioma_only,24,0.1995,0.1455,0.4689,0.2773
+"DDPF-Lite (6C, s42)",All_CNS,37,0.2244,0.1709,0.5088,0.319
+"DDPF-Neuro v2 R1 (6C, s42)",Glioma_only,24,0.2013,0.1463,0.4737,0.2783
+"DDPF-Neuro v2 R1 (6C, s42)",All_CNS,37,0.2276,0.1733,0.5156,0.3219
+Local-Only C6 (s42),Glioma_only,24,0.2256,0.1605,0.5997,0.2747
+Local-Only C6 (s42),All_CNS,37,0.2423,0.1811,0.6027,0.2949

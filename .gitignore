@@ -1,0 +1,162 @@
+# ==============================
+# Python environments
+# ==============================
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.so
+
+# ==============================
+# Jupyter
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# IDE and editor files
+# ==============================
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ==============================
+# Secrets and credentials
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+token.json
+
+# ==============================
+# Raw medical datasets
+# ==============================
+*.nii
+*.nii.gz
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+
+# Dataset directories
+BraTS2021_Training_Data/
+BraTS-Africa/
+BraTS_Africa/
+Global_Data/
+iid_clients/
+non_iid_clients/
+
+# ==============================
+# Processed dataset files
+# ==============================
+*.npz
+*.npy
+
+# ==============================
+# Model checkpoints and weights
+# ==============================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# ==============================
+# Training logs and temporary files
+# ==============================
+runs/
+wandb/
+mlruns/
+ray_results/
+lightning_logs/
+tensorboard/
+*.log
+*.tmp
+
+# ==============================
+# Cache and temporary files
+# ==============================
+.cache/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Build files
+# ==============================
+build/
+dist/
+*.egg-info/
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dataset files
+*.nii
+*.nii.gz
+*.npz
+*.npy
+*.tar
+*.tar.gz
+*.zip
+
+# Raw and processed datasets
+dataset/raw/
+dataset/preprocessed/
+dataset/external/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Results that should not be version-controlled
+results/checkpoints/
+results/logs/
+
+# Python environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+token.json
+
+# Temporary files
+.DS_Store
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+# Exclude all experiment logs
+results/**/logs/
+
+# Exclude individual patient-level metrics
+*per_patient*.csv
+
+# Exclude temporary LibreOffice lock files
+.~lock.*
+
+# Exclude Python caches
+__pycache__/
+*.py[cod]
+# Exclude all model checkpoints, including nested experiment checkpoints
+results/**/checkpoints/
+# Exclude individual patient-level evaluation results
+results/**/per_patient/

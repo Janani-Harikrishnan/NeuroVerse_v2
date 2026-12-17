@@ -1,0 +1,7 @@
+Centre,Glioma_Train,Glioma_Val,Glioma_Test,Glioma_Total,AllCNS_Train,AllCNS_Val,AllCNS_Test,AllCNS_Total
+NKDC,29,7,12,48,49,13,22,84
+CRV,17,4,7,28,21,5,8,34
+MEDHUB,8,2,4,14,10,2,5,17
+LASUTH,3,1,1,5,6,2,2,10
+LILY,0,0,0,0,1,0,0,1
+TOTAL,57,14,24,95,87,22,37,146

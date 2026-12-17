@@ -1,0 +1,47 @@
+# Independent Phase 8 Algorithm Config: DDPF-Neuro v2 R1 (Mean-Centered Residual Uplift + Ditto)
+algorithm: "ddpf_v2_r1"
+base_config: "/home/janani/Projects/Neuroverse/configs/phase8/phase8_base.yaml"
+ddpf:
+  uncertainty:
+    enabled: true
+    mc_samples: 5
+    dropout_p: 0.1
+    diag_max_batches: 10
+  difficulty:
+    enabled: true
+    use_mc_uncertainty: true
+    weight_uncertainty: 0.50
+    weight_loss: 0.30
+    weight_region_complexity: 0.20
+  reliability:
+    enabled: true
+    weight_align: 0.50
+    weight_norm: 0.30
+    weight_temporal: 0.20
+    norm_ratio_tolerance: 1.8
+    norm_ratio_sigma: 1.2
+    min_cosine_threshold: -0.15
+  diversity:
+    enabled: true
+    use_feature_moments: true
+    weight_update_diversity: 0.70
+    weight_feature_diversity: 0.30
+  aggregation:
+    mode: "ddpf_v2_r1"
+    use_difficulty: true
+    use_reliability: true
+    use_diversity: true
+    beta_difficulty: 0.15
+    beta_diversity: 0.15
+    uplift_floor: 0.10
+    reliability_threshold: 0.25
+    min_client_weight: 0.02
+    max_client_weight: 0.70
+    server_lr: 1.0
+  personalization:
+    enabled: true
+    local_steps: 15
+    lr: 0.00025
+    proximal_mu: 0.05
+    blend_gamma: 1.0
+description: "DDPF-Neuro v2 R1: mean-centered residual uplift around p_k with [0.02, 0.70] simplex and Ditto."

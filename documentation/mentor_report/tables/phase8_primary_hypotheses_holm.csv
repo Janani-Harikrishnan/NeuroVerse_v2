@@ -1,0 +1,7 @@
+domain,comparison_id,comparison,metric,is_primary_hypothesis,n,mean_a,mean_b,mean_diff,ci95_low,ci95_high,t_p_value,wilcoxon_p_value,cohens_d_paired,cliffs_delta,wilcoxon_p_value_holm,significant_holm_0_05
+Africa_Glioma_n24,H1_primary,DDPF-Lite vs FedAvg,mean_dice,True,24,0.8159,0.8164,-0.0005,-0.0022,0.0011,0.5520159383515675,0.40611207485198975,-0.1232,-0.0104,0.40611207485198975,False
+Africa_Glioma_n24,H2_primary,DDPF-Neuro v2 R1 vs DDPF-Lite,mean_dice,True,24,0.8144,0.8159,-0.0015,-0.0046,0.0014,0.37685987669968,0.06910169124603271,-0.1839,-0.0243,0.13820338249206543,False
+Africa_AllCNS_n37,H1_primary,DDPF-Lite vs FedAvg,mean_dice,True,37,0.7813,0.7814,-0.0001,-0.0016,0.0014,0.8454212829879829,0.13256435086077545,-0.0323,-0.0139,0.2651287017215509,False
+Africa_AllCNS_n37,H2_primary,DDPF-Neuro v2 R1 vs DDPF-Lite,mean_dice,True,37,0.7801,0.7813,-0.0011,-0.0035,0.0009,0.3335595669501985,0.1448028364102356,-0.1611,-0.0139,0.2651287017215509,False
+BraTS21_Test_n188,H1_primary,DDPF-Lite vs FedAvg,mean_dice,True,188,0.8132,0.8132,0.0,-0.0007,0.0008,0.9249706323548486,0.995728080139351,0.0069,0.0003,0.995728080139351,False
+BraTS21_Test_n188,H2_primary,DDPF-Neuro v2 R1 vs DDPF-Lite,mean_dice,True,188,0.8125,0.8132,-0.0007,-0.0018,0.0003,0.17174143517937623,0.3676816455950379,-0.1001,0.0011,0.7353632911900758,False

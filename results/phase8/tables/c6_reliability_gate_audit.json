@@ -1,0 +1,8 @@
+{
+  "c6_total_round_records": 140,
+  "c6_min_reliability_score": 0.7114,
+  "c6_max_reliability_score": 0.8703,
+  "c6_min_cos_to_median": 0.2565,
+  "c6_max_norm_ratio": 0.9299,
+  "c6_flagged_below_0_25_count": 0
+}

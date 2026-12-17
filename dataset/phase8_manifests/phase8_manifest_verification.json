@@ -1,0 +1,246 @@
+{
+  "brats21_val": 187,
+  "brats21_test": 188,
+  "africa_glioma": {
+    "train": 57,
+    "val": 14,
+    "test": 24
+  },
+  "africa_all_cns": {
+    "train": 87,
+    "val": 22,
+    "test": 37
+  },
+  "scenarios": {
+    "iid": {
+      "clients": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "num_clients": 6,
+      "client_counts": {
+        "C1": 176,
+        "C2": 175,
+        "C3": 175,
+        "C4": 175,
+        "C5": 175,
+        "C6": 57
+      },
+      "client_centres": {
+        "C1": {
+          "C1": 176
+        },
+        "C2": {
+          "C2": 175
+        },
+        "C3": {
+          "C3": 175
+        },
+        "C4": {
+          "C4": 175
+        },
+        "C5": {
+          "C5": 175
+        },
+        "C6": {
+          "NKDC": 29,
+          "CRV": 17,
+          "MEDHUB": 8,
+          "LASUTH": 3
+        }
+      },
+      "total_train_patients": 933,
+      "total_val_patients": 201,
+      "total_test_patients": 212,
+      "zero_leakage_verified": true
+    },
+    "quantity_skew": {
+      "clients": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "num_clients": 6,
+      "client_counts": {
+        "C1": 53,
+        "C2": 88,
+        "C3": 140,
+        "C4": 228,
+        "C5": 367,
+        "C6": 57
+      },
+      "client_centres": {
+        "C1": {
+          "C1": 53
+        },
+        "C2": {
+          "C2": 88
+        },
+        "C3": {
+          "C3": 140
+        },
+        "C4": {
+          "C4": 228
+        },
+        "C5": {
+          "C5": 367
+        },
+        "C6": {
+          "NKDC": 29,
+          "CRV": 17,
+          "MEDHUB": 8,
+          "LASUTH": 3
+        }
+      },
+      "total_train_patients": 933,
+      "total_val_patients": 201,
+      "total_test_patients": 212,
+      "zero_leakage_verified": true
+    },
+    "tumour_burden_skew": {
+      "clients": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "num_clients": 6,
+      "client_counts": {
+        "C1": 176,
+        "C2": 175,
+        "C3": 175,
+        "C4": 175,
+        "C5": 175,
+        "C6": 57
+      },
+      "client_centres": {
+        "C1": {
+          "C1": 176
+        },
+        "C2": {
+          "C2": 175
+        },
+        "C3": {
+          "C3": 175
+        },
+        "C4": {
+          "C4": 175
+        },
+        "C5": {
+          "C5": 175
+        },
+        "C6": {
+          "NKDC": 29,
+          "CRV": 17,
+          "MEDHUB": 8,
+          "LASUTH": 3
+        }
+      },
+      "total_train_patients": 933,
+      "total_val_patients": 201,
+      "total_test_patients": 212,
+      "zero_leakage_verified": true
+    },
+    "region_skew": {
+      "clients": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "num_clients": 6,
+      "client_counts": {
+        "C1": 176,
+        "C2": 175,
+        "C3": 175,
+        "C4": 175,
+        "C5": 175,
+        "C6": 57
+      },
+      "client_centres": {
+        "C1": {
+          "C1": 176
+        },
+        "C2": {
+          "C2": 175
+        },
+        "C3": {
+          "C3": 175
+        },
+        "C4": {
+          "C4": 175
+        },
+        "C5": {
+          "C5": 175
+        },
+        "C6": {
+          "NKDC": 29,
+          "CRV": 17,
+          "MEDHUB": 8,
+          "LASUTH": 3
+        }
+      },
+      "total_train_patients": 933,
+      "total_val_patients": 201,
+      "total_test_patients": 212,
+      "zero_leakage_verified": true
+    },
+    "combined_non_iid": {
+      "clients": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "num_clients": 6,
+      "client_counts": {
+        "C1": 60,
+        "C2": 100,
+        "C3": 150,
+        "C4": 230,
+        "C5": 336,
+        "C6": 57
+      },
+      "client_centres": {
+        "C1": {
+          "C1": 60
+        },
+        "C2": {
+          "C2": 100
+        },
+        "C3": {
+          "C3": 150
+        },
+        "C4": {
+          "C4": 230
+        },
+        "C5": {
+          "C5": 336
+        },
+        "C6": {
+          "NKDC": 29,
+          "CRV": 17,
+          "MEDHUB": 8,
+          "LASUTH": 3
+        }
+      },
+      "total_train_patients": 933,
+      "total_val_patients": 201,
+      "total_test_patients": 212,
+      "zero_leakage_verified": true
+    }
+  }
+}

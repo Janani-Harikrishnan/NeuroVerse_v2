@@ -1,0 +1,98 @@
+# DDPF-Neuro Pilot & Modular Configuration (Stage 4 & Stage 7)
+seed: 42
+
+paths:
+  splits_dir: "/home/janani/Projects/Neuroverse/dataset/splits"
+  preprocessed_dir: "/home/janani/Projects/Neuroverse/dataset/preprocessed"
+  clients_dir: "/home/janani/Projects/Neuroverse/dataset/clients"
+  checkpoint_dir: "/home/janani/Projects/Neuroverse/results/checkpoints/ddpf"
+  log_dir: "/home/janani/Projects/Neuroverse/results/logs/ddpf"
+  tables_dir: "/home/janani/Projects/Neuroverse/results/tables/ddpf"
+  figures_dir: "/home/janani/Projects/Neuroverse/results/figures/ddpf"
+
+model:
+  name: "unet3d"
+  in_channels: 4
+  out_channels: 4
+  channels: [32, 64, 128, 256, 320]
+  strides: [2, 2, 2, 2]
+  num_res_units: 2
+  norm: "INSTANCE"
+  dropout: 0.1 # Enables MC Dropout natively without adding extra parameters (12,872,425 params)
+
+loss:
+  name: "dice_ce"
+  lambda_dice: 1.0
+  lambda_ce: 1.0
+  squared_pred: false
+
+training:
+  local_epochs: 1
+  patch_size: [96, 96, 96]
+  patches_per_load: 2
+  tumor_bias_prob: 0.70
+  batch_size: 1
+  num_workers: 4
+  lr: 0.0005
+  weight_decay: 0.00001
+  use_amp: true
+  grad_clip_norm: 1.0
+
+federated:
+  num_clients: 5
+  num_rounds: 5
+  val_interval: 1
+  fraction_train: 1.0
+  ray_client_cpus: 4
+  ray_client_gpus: 1.0
+
+evaluation:
+  roi_size: [96, 96, 96]
+  sw_batch_size: 4
+  overlap: 0.25
+
+ddpf:
+  uncertainty:
+    enabled: true
+    mc_samples: 5
+    dropout_p: 0.1
+    diag_max_batches: 10
+  difficulty:
+    enabled: true
+    use_mc_uncertainty: true
+    weight_uncertainty: 0.50
+    weight_loss: 0.30
+    weight_region_complexity: 0.20
+  reliability:
+    enabled: true
+    weight_align: 0.50
+    weight_norm: 0.30
+    weight_temporal: 0.20
+    norm_ratio_tolerance: 1.8
+    norm_ratio_sigma: 1.2
+    min_cosine_threshold: -0.15
+  diversity:
+    enabled: true
+    use_feature_moments: true
+    weight_update_diversity: 0.70
+    weight_feature_diversity: 0.30
+  aggregation:
+    use_difficulty: true
+    use_reliability: true
+    use_diversity: true
+    alpha_difficulty: 0.25
+    alpha_diversity: 0.20
+    reliability_threshold: 0.25
+    min_client_weight: 0.08
+    max_client_weight: 0.40
+    share_smoothing: 0.05
+    server_lr: 1.0
+  personalization:
+    enabled: true
+    local_steps: 15
+    lr: 0.00025
+    proximal_mu: 0.05
+    blend_gamma: 0.5
+
+logging:
+  show_client_progress: false

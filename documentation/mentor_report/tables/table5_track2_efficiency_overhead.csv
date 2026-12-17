@@ -1,0 +1,7 @@
+Algorithm,Parameters,Comm_Bytes_Per_Round,Total_Comm_Bytes_10R,Total_Comm_MiB_10R,Total_Comm_MB_10R,Relative_Comm,Mean_Wall_Time_s_3Seeds,Extra_Compute_Source
+FedAvg (6C),12872425,618010140,6180101400,5893.803,6180.101,1.000x,852.74,Baseline weighted aggregation
+"FedProx (6C, mu=0.01)",12872425,618010140,6180101400,5893.803,6180.101,1.000x,811.29,Local proximal L2 term
+Corrected SCAFFOLD (6C),12872425,1236020280,12360202800,11787.606,12360.203,2.000x,848.31,"Server & client control variate vectors (c, c_k)"
+DDPF-Lite (6C),12872425,618010140,6180101400,5893.803,6180.101,1.000x,984.61,Server reliability gate g(R_k^t) + Ditto eval (0 MC)
+DDPF-Neuro v2 R1 (6C),12872425,618027066,6180270660,5893.964,6180.271,1.00003x (+169.3 KB total),1127.04,M=5 MC Dropout diagnostics (+32.2% wall time vs FedAvg) + bottleneck W2
+Local-Only C6 (Africa),12872425,0,0,0.0,0.0,0.000x,48.86,Isolated C6 training only (n=57)

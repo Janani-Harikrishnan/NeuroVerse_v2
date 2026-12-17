@@ -1,0 +1,21 @@
+scenario,algorithm,algorithm_label,n_seeds,global_dice_mean,global_dice_std,global_dice_ci95_low,global_dice_ci95_high,worst_client_mean,worst_client_std,hd95_mean,hd95_std
+combined_non_iid,ddpf_neuro,DDPF-Neuro,3,0.8161,0.0118,0.7868,0.8454,0.7628,0.0242,21.8673,3.8754
+combined_non_iid,fedavg,FedAvg,3,0.8199,0.006,0.805,0.8349,0.7504,0.0412,21.121,2.2453
+combined_non_iid,fedprox,FedProx,3,0.8081,0.0021,0.8028,0.8134,0.7278,0.0358,22.4722,1.2661
+combined_non_iid,scaffold_corrected,Corrected SCAFFOLD,3,0.8069,0.0097,0.7829,0.8308,0.7198,0.0742,24.8983,3.594
+iid,ddpf_neuro,DDPF-Neuro,1,0.8041,0.0,0.8041,0.8041,0.7715,0.0,21.8721,0.0
+iid,fedavg,FedAvg,1,0.7886,0.0,0.7886,0.7886,0.6886,0.0,29.4466,0.0
+iid,fedprox,FedProx,1,0.7869,0.0,0.7869,0.7869,0.6856,0.0,31.0386,0.0
+iid,scaffold_corrected,Corrected SCAFFOLD,1,0.7959,0.0,0.7959,0.7959,0.7322,0.0,26.0679,0.0
+quantity_skew,ddpf_neuro,DDPF-Neuro,1,0.7977,0.0,0.7977,0.7977,0.7974,0.0,28.317,0.0
+quantity_skew,fedavg,FedAvg,1,0.8098,0.0,0.8098,0.8098,0.7218,0.0,25.3644,0.0
+quantity_skew,fedprox,FedProx,1,0.7907,0.0,0.7907,0.7907,0.751,0.0,29.9634,0.0
+quantity_skew,scaffold_corrected,Corrected SCAFFOLD,1,0.7959,0.0,0.7959,0.7959,0.7432,0.0,29.235,0.0
+region_skew,ddpf_neuro,DDPF-Neuro,1,0.792,0.0,0.792,0.792,0.7214,0.0,29.497,0.0
+region_skew,fedavg,FedAvg,1,0.7934,0.0,0.7934,0.7934,0.7046,0.0,29.3216,0.0
+region_skew,fedprox,FedProx,1,0.7753,0.0,0.7753,0.7753,0.7176,0.0,41.2812,0.0
+region_skew,scaffold_corrected,Corrected SCAFFOLD,1,0.7899,0.0,0.7899,0.7899,0.7416,0.0,29.9187,0.0
+tumour_burden_skew,ddpf_neuro,DDPF-Neuro,3,0.781,0.0129,0.7488,0.8132,0.7134,0.0174,32.9108,3.3564
+tumour_burden_skew,fedavg,FedAvg,3,0.7798,0.0145,0.7436,0.8159,0.6858,0.0399,33.2206,4.0475
+tumour_burden_skew,fedprox,FedProx,3,0.7748,0.011,0.7475,0.802,0.67,0.0332,34.3777,3.6187
+tumour_burden_skew,scaffold_corrected,Corrected SCAFFOLD,3,0.7741,0.0079,0.7544,0.7939,0.6755,0.0228,35.6895,2.5549

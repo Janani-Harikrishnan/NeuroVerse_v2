@@ -1,0 +1,6 @@
+# Independent Phase 8 Algorithm Config: FedProx
+algorithm: "fedprox"
+base_config: "/home/janani/Projects/Neuroverse/configs/phase8/phase8_base.yaml"
+training_overrides:
+  proximal_mu: 0.01
+description: "FedProx (mu=0.01) across C1..C6 with InstanceNorm3d + dropout=0.1."

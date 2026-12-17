@@ -1,0 +1,4 @@
+# Independent Phase 8 Algorithm Config: FedAvg
+algorithm: "fedavg"
+base_config: "/home/janani/Projects/Neuroverse/configs/phase8/phase8_base.yaml"
+description: "Standard sample-weighted FedAvg across C1..C6 with InstanceNorm3d + dropout=0.1."

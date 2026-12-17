@@ -1,0 +1,49 @@
+# Phase 2B Preprocessing Configuration (NEUROVERSE / DDPF-Neuro)
+version: "1.0.0"
+seed: 42
+
+paths:
+  tar_archive: "/home/janani/Neuroverse/BraTS2021_Training_Data.tar"
+  splits_dir: "/home/janani/Projects/Neuroverse/dataset/splits"
+  pilot_output_dir: "/home/janani/Projects/Neuroverse/dataset/preprocessed/pilot"
+
+input:
+  modality_order:
+    - "flair"
+    - "t1"
+    - "t1ce"
+    - "t2"
+  segmentation_modality: "seg"
+  reference_modality: "flair"
+  expected_raw_shape_xyz: [240, 240, 155]
+  expected_voxel_spacing_mm: [1.0, 1.0, 1.0]
+  expected_axcodes: "LPS"
+  affine_atol: 1.0e-5
+  transpose_axes_to_dhw: [2, 1, 0] # (X=240, Y=240, Z=155) -> (D=155, H=240, W=240)
+
+normalization:
+  method: "per_patient_per_modality_nonzero_zscore"
+  compute_stats_dtype: "float64"
+  output_dtype: "float32"
+  eps_std: 1.0e-8
+  preserve_zero_background: true
+
+segmentation:
+  raw_labels: [0, 1, 2, 4]
+  label_mapping:
+    0: 0 # Background -> 0
+    1: 1 # NCR/NET -> 1
+    2: 2 # Edema -> 2
+    4: 3 # Enhancing tumour -> 3
+  output_dtype: "uint8"
+
+cropping:
+  enabled: true
+  method: "union_nonzero_foreground_bbox"
+  margin_dhw: [4, 4, 4]
+  verify_all_tumor_voxels_preserved: true
+
+storage:
+  format: "npz_compressed"
+  image_dtype: "float32"
+  seg_dtype: "uint8"

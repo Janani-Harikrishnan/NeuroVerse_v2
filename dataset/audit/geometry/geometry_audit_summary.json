@@ -1,0 +1,59 @@
+{
+  "audit_timestamp_utc": "2026-12-08T16:51:19.631482+00:00",
+  "source_archive": "/home/janani/Neuroverse/BraTS2021_Training_Data.tar",
+  "elapsed_seconds": 6.145,
+  "disk_free_bytes": 7468519424,
+  "tolerances": {
+    "exact_atol": 1e-06,
+    "aligned_with_tolerance_atol": 0.001
+  },
+  "patients_audited": 1251,
+  "nifti_files_audited": 6255,
+  "header_status_counts": {
+    "VALID": 6255
+  },
+  "dimension_distribution": {
+    "240x240x155": 6255
+  },
+  "voxel_spacing_distribution": {
+    "1.0x1.0x1.0": 6255
+  },
+  "qform_code_distribution": {
+    "1": 5576,
+    "2": 679
+  },
+  "sform_code_distribution": {
+    "0": 3324,
+    "1": 2931
+  },
+  "effective_affine_source_distribution": {
+    "sform": 2931,
+    "qform": 3324
+  },
+  "axcodes_distribution": {
+    "LPS": 6255
+  },
+  "affine_det_distribution": {
+    "1.000000": 6255
+  },
+  "scaling_slope_inter_distribution": {
+    "slope=None,inter=None": 6255
+  },
+  "unique_effective_affines_normalized_count": 1,
+  "unique_effective_affines_normalized": {
+    "[[-1.0, 0.0, 0.0, 0.0], [0.0, -1.0, 0.0, 239.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]": 6255
+  },
+  "patients_with_differing_form_codes": 301,
+  "alignment_status_counts": {
+    "ALIGNED": 1251
+  },
+  "max_observed_affine_diff_across_patients": 0.0,
+  "max_observed_corner_diff_mm_across_patients": 0.0,
+  "non_aligned_examples": [],
+  "aligned_with_tolerance_examples": [],
+  "overall_status": "PASS",
+  "output_sha256": {
+    "nifti_geometry_metadata.csv": "7a9cb1c8c0234c76b26640d2da20d51fada431de527767af0aa1d0791ecdb2e7",
+    "cross_modality_alignment.csv": "db9ca37397d67566473964a8ad4d3bd58e1c4c0c5869cb4c8538dfec7b593a45"
+  }
+}

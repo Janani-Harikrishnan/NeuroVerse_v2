@@ -1,0 +1,3 @@
+Method,Scenario,Rounds,Best Round,Global Val Mean Dice,Global Test Mean Dice,Global Test WT Dice,Global Test TC Dice,Global Test ET Dice,Global Test Mean HD95 (mm),Pers Mean-Client Test Dice,Pers Worst-Client Test Dice,Pers Client Std,Wall Time (s),Comm (MiB),Comm (MB),Peak VRAM (GB)
+DDPF-Neuro (Pilot Global),combined_non_iid,5,5,0.7533,0.7604,0.8172,0.7444,0.7197,32.7927,0.7144,0.6946,0.024,711.15,2455.819,2575.113,0.701
+"FedAvg Reference (10 rounds, Phase 4)",combined_non_iid,10,10,0.8164,0.8171,0.8648,0.8163,0.7702,23.1654,0.7726,0.7435,0.025,759.94,4911.5,5150.081,0.659

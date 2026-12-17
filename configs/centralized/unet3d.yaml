@@ -1,0 +1,43 @@
+# Centralized 3D U-Net Baseline Configuration
+paths:
+  splits_dir: "/home/janani/Projects/Neuroverse/dataset/splits"
+  preprocessed_dir: "/home/janani/Projects/Neuroverse/dataset/preprocessed"
+  checkpoint_dir: "/home/janani/Projects/Neuroverse/results/checkpoints/centralized"
+  log_dir: "/home/janani/Projects/Neuroverse/results/logs/centralized"
+
+model:
+  name: "unet3d"
+  in_channels: 4
+  out_channels: 4
+  channels: [32, 64, 128, 256, 320]
+  strides: [2, 2, 2, 2]
+  num_res_units: 2
+  norm: "INSTANCE"
+  dropout: 0.0
+
+loss:
+  name: "dice_ce"
+  lambda_dice: 1.0
+  lambda_ce: 1.0
+  squared_pred: false
+
+training:
+  seeds: [42, 43, 44]
+  patch_size: [96, 96, 96]
+  patches_per_load: 2
+  tumor_bias_prob: 0.70
+  batch_size: 1 # 1 patient * 2 patches = 2 patches per optimizer step
+  num_workers: 8
+  epochs: 15
+  val_interval: 5
+  early_stop_patience: 4
+  lr: 0.0005
+  min_lr: 0.000001
+  weight_decay: 0.00001
+  use_amp: true
+  grad_clip_norm: 1.0
+
+evaluation:
+  roi_size: [96, 96, 96]
+  sw_batch_size: 4
+  overlap: 0.25

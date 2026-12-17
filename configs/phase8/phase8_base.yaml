@@ -1,0 +1,74 @@
+# Phase 8 Frozen Base Configuration (Six-Client External Validation: C1..C5 BraTS21 + C6 BraTS-Africa)
+version: "8.0.0"
+seed: 42
+multiseed_plan: [42, 43, 44]
+
+storage:
+  min_free_gb: 5.0
+  target_headroom_gb: 10.0
+
+paths:
+  brats21_splits_dir: "/home/janani/Projects/Neuroverse/dataset/splits"
+  brats21_preprocessed_dir: "/home/janani/Projects/Neuroverse/dataset/preprocessed"
+  brats21_clients_dir: "/home/janani/Projects/Neuroverse/dataset/clients"
+  external_africa_raw_dir: "/home/janani/Projects/Neuroverse/dataset/external/brats_africa/raw"
+  external_africa_preprocessed_dir: "/home/janani/Projects/Neuroverse/dataset/external/brats_africa/preprocessed"
+  checkpoint_dir: "/home/janani/Projects/Neuroverse/results/phase8/checkpoints"
+  log_dir: "/home/janani/Projects/Neuroverse/results/phase8/logs"
+  tables_dir: "/home/janani/Projects/Neuroverse/results/phase8/tables"
+  figures_dir: "/home/janani/Projects/Neuroverse/results/phase8/figures"
+
+external_dataset:
+  name: "brats_africa"
+  domain: "africa_1.5t"
+  pool_as_single_client: true
+  client_id: "C6"
+  preserve_centre_metadata: true
+  glioma_primary_min_masked: 80
+  label_schema: "brats2023_standard" # Explicit; verify via --audit-only on staging before preprocessing
+
+model:
+  name: "unet3d"
+  in_channels: 4
+  out_channels: 4
+  channels: [32, 64, 128, 256, 320]
+  strides: [2, 2, 2, 2]
+  num_res_units: 2
+  norm: "INSTANCE"
+  dropout: 0.1
+
+loss:
+  name: "dice_ce"
+  lambda_dice: 1.0
+  lambda_ce: 1.0
+  squared_pred: false
+
+training:
+  local_epochs: 1
+  patch_size: [96, 96, 96]
+  patches_per_load: 2
+  tumor_bias_prob: 0.70
+  batch_size: 1
+  num_workers: 4
+  lr: 0.0005
+  weight_decay: 0.00001
+  use_amp: true
+  grad_clip_norm: 1.0
+  proximal_mu: 0.01
+
+federated:
+  num_clients: 6
+  clients: ["C1", "C2", "C3", "C4", "C5", "C6"]
+  num_rounds: 10
+  val_interval: 5
+  val_selection_rule: "domain_balanced_macro" # 0.5 * Val_BraTS21 + 0.5 * Val_Africa
+  fraction_train: 1.0
+  min_train_nodes: 6
+  ray_client_cpus: 4
+  ray_client_gpus: 1.0
+
+evaluation:
+  roi_size: [96, 96, 96]
+  sw_batch_size: 4
+  overlap: 0.25
+  client_matched_allowed_scenarios: ["tumour_burden_skew", "region_skew", "combined_non_iid", "brats_africa_c6"]

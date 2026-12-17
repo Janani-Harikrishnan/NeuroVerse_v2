@@ -1,0 +1,239 @@
+{
+  "generated_timestamp_utc": "2026-12-07T18:25:01.988883+00:00",
+  "random_seed": 42,
+  "source_archive": "/home/janani/Neuroverse/BraTS2021_Training_Data.tar",
+  "target_counts": {
+    "train": 876,
+    "val": 187,
+    "test": 188
+  },
+  "actual_counts": {
+    "train": 876,
+    "val": 187,
+    "test": 188
+  },
+  "stratum_allocation": {
+    "L1=0_L2=1_L4=0": {
+      "train": 4,
+      "val": 1,
+      "test": 1
+    },
+    "L1=0_L2=1_L4=1_High": {
+      "train": 12,
+      "val": 3,
+      "test": 3
+    },
+    "L1=0_L2=1_L4=1_Low": {
+      "train": 13,
+      "val": 3,
+      "test": 3
+    },
+    "L1=1_L2=0_L4=1": {
+      "train": 1,
+      "val": 0,
+      "test": 0
+    },
+    "L1=1_L2=1_L4=0_High": {
+      "train": 9,
+      "val": 2,
+      "test": 2
+    },
+    "L1=1_L2=1_L4=0_Low": {
+      "train": 10,
+      "val": 2,
+      "test": 2
+    },
+    "L1=1_L2=1_L4=1_Q1": {
+      "train": 207,
+      "val": 44,
+      "test": 44
+    },
+    "L1=1_L2=1_L4=1_Q2": {
+      "train": 206,
+      "val": 44,
+      "test": 45
+    },
+    "L1=1_L2=1_L4=1_Q3": {
+      "train": 207,
+      "val": 44,
+      "test": 44
+    },
+    "L1=1_L2=1_L4=1_Q4": {
+      "train": 207,
+      "val": 44,
+      "test": 44
+    }
+  },
+  "rare_singleton_compromise": [
+    {
+      "patient_id": "BraTS2021_01531",
+      "split": "train",
+      "tumor_voxels": 125353,
+      "tumor_burden": 0.01404043458781362
+    }
+  ],
+  "phase1a_metadata_validation": {
+    "inventory_unique_patients": 1251,
+    "segmentation_unique_patients": 1251,
+    "metadata_rows": 6255,
+    "all_five_modalities_present_per_patient": true,
+    "affine_summary_present_for_all_rows": true,
+    "patients_with_differing_raw_affine_summary_strings": 536,
+    "patients_with_differing_sform_qform_after_signed_zero_norm": 301,
+    "normalized_affine_summary_distribution": {
+      "ax=LPS;diag=[-1.0, -1.0, 1.0];origin=[0.0, 239.0, 0.0];sform=0;qform=1": 3324,
+      "ax=LPS;diag=[-1.0, -1.0, 1.0];origin=[0.0, 239.0, 0.0];sform=1;qform=1": 2252,
+      "ax=LPS;diag=[-1.0, -1.0, 1.0];origin=[0.0, 239.0, 0.0];sform=1;qform=2": 679
+    },
+    "full_4x4_affine_verifiable_from_audit_metadata": false,
+    "affine_limitation_note": "image_metadata.csv records axcodes, diagonal scale, origin, sform_code, and qform_code, but omits full 4x4 off-diagonal rotation/shear entries. Moreover, 301 patients exhibit differing sform_code/qform_code values across their 5 modalities (and 536 differ when including -0.0 vs 0.0 formatting). Therefore, identical 240x240x155 dimensions and LPS axcodes do not prove identical full 4x4 spatial geometry; full affine equality must be verified in Phase 2.",
+    "audit_summary_status": "PASS"
+  },
+  "automated_split_validation": {
+    "train_count": 876,
+    "val_count": 187,
+    "test_count": 188,
+    "total_unique_patients": 1251,
+    "zero_patient_overlap": true,
+    "all_modalities_represented": true,
+    "complete_patient_coverage": true,
+    "deterministic_reproducibility_verified": true
+  },
+  "partition_statistics": {
+    "overall": {
+      "patient_count": 1251,
+      "share_pct": 100.0,
+      "label_1_present_count": 1208,
+      "label_1_present_pct": 96.56,
+      "label_2_present_count": 1250,
+      "label_2_present_pct": 99.92,
+      "label_4_present_count": 1218,
+      "label_4_present_pct": 97.36,
+      "label_combination_counts": {
+        "L1=1_L2=1_L4=1": 1180,
+        "L1=0_L2=1_L4=1": 37,
+        "L1=1_L2=1_L4=0": 27,
+        "L1=0_L2=1_L4=0": 6,
+        "L1=1_L2=0_L4=1": 1
+      },
+      "tumor_voxels": {
+        "mean": 95967.62,
+        "std": 57318.18,
+        "min": 2808,
+        "q25": 48262.0,
+        "median": 89335.0,
+        "q75": 136700.5,
+        "max": 361783
+      },
+      "tumor_burden_pct": {
+        "mean": 1.0749,
+        "std": 0.642,
+        "median": 1.0006,
+        "min": 0.0315,
+        "max": 4.0522
+      }
+    },
+    "train": {
+      "patient_count": 876,
+      "share_pct": 70.024,
+      "label_1_present_count": 847,
+      "label_1_present_pct": 96.69,
+      "label_2_present_count": 875,
+      "label_2_present_pct": 99.89,
+      "label_4_present_count": 853,
+      "label_4_present_pct": 97.37,
+      "label_combination_counts": {
+        "L1=1_L2=1_L4=1": 827,
+        "L1=0_L2=1_L4=1": 25,
+        "L1=1_L2=1_L4=0": 19,
+        "L1=0_L2=1_L4=0": 4,
+        "L1=1_L2=0_L4=1": 1
+      },
+      "tumor_voxels": {
+        "mean": 95754.34,
+        "std": 56411.15,
+        "min": 2808,
+        "q25": 48642.25,
+        "median": 88919.0,
+        "q75": 136839.25,
+        "max": 298075
+      },
+      "tumor_burden_pct": {
+        "mean": 1.0725,
+        "std": 0.6318,
+        "median": 0.996,
+        "min": 0.0315,
+        "max": 3.3387
+      }
+    },
+    "val": {
+      "patient_count": 187,
+      "share_pct": 14.948,
+      "label_1_present_count": 180,
+      "label_1_present_pct": 96.26,
+      "label_2_present_count": 187,
+      "label_2_present_pct": 100.0,
+      "label_4_present_count": 182,
+      "label_4_present_pct": 97.33,
+      "label_combination_counts": {
+        "L1=1_L2=1_L4=1": 176,
+        "L1=0_L2=1_L4=1": 6,
+        "L1=1_L2=1_L4=0": 4,
+        "L1=0_L2=1_L4=0": 1
+      },
+      "tumor_voxels": {
+        "mean": 96510.07,
+        "std": 58577.82,
+        "min": 6790,
+        "q25": 49967.0,
+        "median": 89260.0,
+        "q75": 134658.5,
+        "max": 263809
+      },
+      "tumor_burden_pct": {
+        "mean": 1.081,
+        "std": 0.6561,
+        "median": 0.9998,
+        "min": 0.0761,
+        "max": 2.9548
+      }
+    },
+    "test": {
+      "patient_count": 188,
+      "share_pct": 15.028,
+      "label_1_present_count": 181,
+      "label_1_present_pct": 96.28,
+      "label_2_present_count": 188,
+      "label_2_present_pct": 100.0,
+      "label_4_present_count": 183,
+      "label_4_present_pct": 97.34,
+      "label_combination_counts": {
+        "L1=1_L2=1_L4=1": 177,
+        "L1=0_L2=1_L4=1": 6,
+        "L1=1_L2=1_L4=0": 4,
+        "L1=0_L2=1_L4=0": 1
+      },
+      "tumor_voxels": {
+        "mean": 96421.88,
+        "std": 60475.4,
+        "min": 3340,
+        "q25": 45012.25,
+        "median": 90324.0,
+        "q75": 137542.0,
+        "max": 361783
+      },
+      "tumor_burden_pct": {
+        "mean": 1.08,
+        "std": 0.6774,
+        "median": 1.0117,
+        "min": 0.0374,
+        "max": 4.0522
+      }
+    }
+  },
+  "manifest_sha256": {
+    "train_patients.csv": "b001c88d769e71f05ae9c9bbdc5190a4d38e4385f88c812934cbf3774b99c1b8",
+    "val_patients.csv": "46db72c9c2689612f56f8da51eb24334212a3bd34368a106d5c4dcf2718c0e40",
+    "test_patients.csv": "e6fafe49979051b6d11e86403b5c5230ae3fe7b0fe1e5e9df3ce4e102e2470ff"
+  }
+}
